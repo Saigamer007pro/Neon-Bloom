@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Neon Bloom",
+    "description": "This shader shows an aurora of green to red",
     "tags": []
   },
   "renderpass": [
